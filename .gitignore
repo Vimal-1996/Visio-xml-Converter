@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+streamlit_run.log
+streamlit_boot.log
+.claude/

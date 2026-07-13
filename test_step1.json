@@ -1,0 +1,171 @@
+{
+  "source_file": "test.vsdx",
+  "pages": [
+    {
+      "page_name": "Page-1",
+      "page_width": 11.0,
+      "page_height": 8.5,
+      "nodes": [
+        {
+          "id": "1",
+          "master_id": "3",
+          "master_name": "Ellipse",
+          "text": "Start",
+          "x": 1.0,
+          "y": 5.0,
+          "width": 0.6,
+          "height": 0.6
+        },
+        {
+          "id": "2",
+          "master_id": "1",
+          "master_name": "Rectangle",
+          "text": "Receive Request",
+          "x": 2.75,
+          "y": 5.0,
+          "width": 1.5,
+          "height": 1.0
+        },
+        {
+          "id": "3",
+          "master_id": "2",
+          "master_name": "Diamond",
+          "text": "Valid?",
+          "x": 5.0,
+          "y": 5.0,
+          "width": 1.0,
+          "height": 1.0
+        },
+        {
+          "id": "4",
+          "master_id": "1",
+          "master_name": "Rectangle",
+          "text": "Approve Request",
+          "x": 7.0,
+          "y": 6.5,
+          "width": 1.5,
+          "height": 1.0
+        },
+        {
+          "id": "5",
+          "master_id": "1",
+          "master_name": "Rectangle",
+          "text": "Reject Request",
+          "x": 7.0,
+          "y": 3.5,
+          "width": 1.5,
+          "height": 1.0
+        },
+        {
+          "id": "6",
+          "master_id": "3",
+          "master_name": "Ellipse",
+          "text": "End",
+          "x": 9.5,
+          "y": 5.0,
+          "width": 0.6,
+          "height": 0.6
+        }
+      ],
+      "connectors": [
+        {
+          "id": "7",
+          "text": "",
+          "begin": {
+            "x": 1.3,
+            "y": 5.0
+          },
+          "end": {
+            "x": 2.0,
+            "y": 5.0
+          },
+          "begin_arrow": null,
+          "end_arrow": null,
+          "source_id": "1",
+          "target_id": "2"
+        },
+        {
+          "id": "8",
+          "text": "",
+          "begin": {
+            "x": 3.5,
+            "y": 5.0
+          },
+          "end": {
+            "x": 4.5,
+            "y": 5.0
+          },
+          "begin_arrow": null,
+          "end_arrow": null,
+          "source_id": "2",
+          "target_id": "3"
+        },
+        {
+          "id": "9",
+          "text": "Yes",
+          "begin": {
+            "x": 5.5,
+            "y": 5.4
+          },
+          "end": {
+            "x": 6.25,
+            "y": 6.5
+          },
+          "begin_arrow": null,
+          "end_arrow": null,
+          "source_id": "3",
+          "target_id": "4"
+        },
+        {
+          "id": "10",
+          "text": "No",
+          "begin": {
+            "x": 5.5,
+            "y": 4.6
+          },
+          "end": {
+            "x": 6.25,
+            "y": 3.5
+          },
+          "begin_arrow": null,
+          "end_arrow": null,
+          "source_id": "3",
+          "target_id": "5"
+        },
+        {
+          "id": "11",
+          "text": "",
+          "begin": {
+            "x": 7.75,
+            "y": 6.5
+          },
+          "end": {
+            "x": 9.2,
+            "y": 5.0
+          },
+          "begin_arrow": null,
+          "end_arrow": null,
+          "source_id": "4",
+          "target_id": "6"
+        },
+        {
+          "id": "12",
+          "text": "",
+          "begin": {
+            "x": 7.75,
+            "y": 3.5
+          },
+          "end": {
+            "x": 9.2,
+            "y": 5.0
+          },
+          "begin_arrow": null,
+          "end_arrow": null,
+          "source_id": "5",
+          "target_id": "6"
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}

@@ -1,0 +1,191 @@
+{
+  "source_file": "test.vsdx",
+  "pages": [
+    {
+      "page_name": "Page-1",
+      "page_width": 11.0,
+      "page_height": 8.5,
+      "nodes": [
+        {
+          "id": "1",
+          "master_name": "Ellipse",
+          "text": "Start",
+          "x": 1.0,
+          "y": 5.0,
+          "width": 0.6,
+          "height": 0.6,
+          "parent_id": null,
+          "bpmn_type": "startEvent",
+          "confidence": "medium",
+          "classification_method": "heuristic_degree",
+          "needs_review": false
+        },
+        {
+          "id": "2",
+          "master_name": "Rectangle",
+          "text": "Receive Request",
+          "x": 2.75,
+          "y": 5.0,
+          "width": 1.5,
+          "height": 1.0,
+          "parent_id": null,
+          "bpmn_type": "task",
+          "confidence": "medium",
+          "classification_method": "heuristic_rectangle",
+          "needs_review": false
+        },
+        {
+          "id": "3",
+          "master_name": "Diamond",
+          "text": "Valid?",
+          "x": 5.0,
+          "y": 5.0,
+          "width": 1.0,
+          "height": 1.0,
+          "parent_id": null,
+          "bpmn_type": "exclusiveGateway",
+          "confidence": "medium",
+          "classification_method": "heuristic_gateway_label",
+          "needs_review": false
+        },
+        {
+          "id": "4",
+          "master_name": "Rectangle",
+          "text": "Approve Request",
+          "x": 7.0,
+          "y": 6.5,
+          "width": 1.5,
+          "height": 1.0,
+          "parent_id": null,
+          "bpmn_type": "task",
+          "confidence": "medium",
+          "classification_method": "heuristic_rectangle",
+          "needs_review": false
+        },
+        {
+          "id": "5",
+          "master_name": "Rectangle",
+          "text": "Reject Request",
+          "x": 7.0,
+          "y": 3.5,
+          "width": 1.5,
+          "height": 1.0,
+          "parent_id": null,
+          "bpmn_type": "task",
+          "confidence": "medium",
+          "classification_method": "heuristic_rectangle",
+          "needs_review": false
+        },
+        {
+          "id": "6",
+          "master_name": "Ellipse",
+          "text": "End",
+          "x": 9.5,
+          "y": 5.0,
+          "width": 0.6,
+          "height": 0.6,
+          "parent_id": null,
+          "bpmn_type": "endEvent",
+          "confidence": "medium",
+          "classification_method": "heuristic_degree",
+          "needs_review": false
+        }
+      ],
+      "edges": [
+        {
+          "id": "7",
+          "text": "",
+          "source_id": "1",
+          "target_id": "2",
+          "direction_resolved_by": "assumed_begin_to_end",
+          "flipped": false
+        },
+        {
+          "id": "8",
+          "text": "",
+          "source_id": "2",
+          "target_id": "3",
+          "direction_resolved_by": "assumed_begin_to_end",
+          "flipped": false
+        },
+        {
+          "id": "9",
+          "text": "Yes",
+          "source_id": "3",
+          "target_id": "4",
+          "direction_resolved_by": "assumed_begin_to_end",
+          "flipped": false
+        },
+        {
+          "id": "10",
+          "text": "No",
+          "source_id": "3",
+          "target_id": "5",
+          "direction_resolved_by": "assumed_begin_to_end",
+          "flipped": false
+        },
+        {
+          "id": "11",
+          "text": "",
+          "source_id": "4",
+          "target_id": "6",
+          "direction_resolved_by": "assumed_begin_to_end",
+          "flipped": false
+        },
+        {
+          "id": "12",
+          "text": "",
+          "source_id": "5",
+          "target_id": "6",
+          "direction_resolved_by": "assumed_begin_to_end",
+          "flipped": false
+        }
+      ]
+    }
+  ],
+  "is_valid": true,
+  "issues": [
+    {
+      "severity": "warning",
+      "category": "direction_assumption",
+      "page_name": null,
+      "ids": [],
+      "message": "Connector 7: no arrowhead data present; assuming Begin->End direction (1 -> 2). Verify manually if this looks wrong."
+    },
+    {
+      "severity": "warning",
+      "category": "direction_assumption",
+      "page_name": null,
+      "ids": [],
+      "message": "Connector 8: no arrowhead data present; assuming Begin->End direction (2 -> 3). Verify manually if this looks wrong."
+    },
+    {
+      "severity": "warning",
+      "category": "direction_assumption",
+      "page_name": null,
+      "ids": [],
+      "message": "Connector 9: no arrowhead data present; assuming Begin->End direction (3 -> 4). Verify manually if this looks wrong."
+    },
+    {
+      "severity": "warning",
+      "category": "direction_assumption",
+      "page_name": null,
+      "ids": [],
+      "message": "Connector 10: no arrowhead data present; assuming Begin->End direction (3 -> 5). Verify manually if this looks wrong."
+    },
+    {
+      "severity": "warning",
+      "category": "direction_assumption",
+      "page_name": null,
+      "ids": [],
+      "message": "Connector 11: no arrowhead data present; assuming Begin->End direction (4 -> 6). Verify manually if this looks wrong."
+    },
+    {
+      "severity": "warning",
+      "category": "direction_assumption",
+      "page_name": null,
+      "ids": [],
+      "message": "Connector 12: no arrowhead data present; assuming Begin->End direction (5 -> 6). Verify manually if this looks wrong."
+    }
+  ]
+}

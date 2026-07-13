@@ -1,0 +1,81 @@
+ <?xml version='1.0' encoding='UTF-8'?>
+<bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="Definitions_1" targetNamespace="http://bpmn.io/schema/bpmn">
+  <bpmn:process id="Process_1" isExecutable="false">
+    <bpmn:startEvent id="Node_1" name="Start">
+      <bpmn:outgoing>Flow_7</bpmn:outgoing>
+    </bpmn:startEvent>
+    <bpmn:task id="Node_2" name="Receive Request">
+      <bpmn:incoming>Flow_7</bpmn:incoming>
+      <bpmn:outgoing>Flow_8</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:exclusiveGateway id="Node_3" name="Valid?">
+      <bpmn:incoming>Flow_8</bpmn:incoming>
+      <bpmn:outgoing>Flow_9</bpmn:outgoing>
+      <bpmn:outgoing>Flow_10</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:task id="Node_4" name="Approve Request">
+      <bpmn:incoming>Flow_9</bpmn:incoming>
+      <bpmn:outgoing>Flow_11</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="Node_5" name="Reject Request">
+      <bpmn:incoming>Flow_10</bpmn:incoming>
+      <bpmn:outgoing>Flow_12</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:endEvent id="Node_6" name="End">
+      <bpmn:incoming>Flow_11</bpmn:incoming>
+      <bpmn:incoming>Flow_12</bpmn:incoming>
+    </bpmn:endEvent>
+    <bpmn:sequenceFlow id="Flow_7" sourceRef="Node_1" targetRef="Node_2"/>
+    <bpmn:sequenceFlow id="Flow_8" sourceRef="Node_2" targetRef="Node_3"/>
+    <bpmn:sequenceFlow id="Flow_9" sourceRef="Node_3" targetRef="Node_4" name="Yes"/>
+    <bpmn:sequenceFlow id="Flow_10" sourceRef="Node_3" targetRef="Node_5" name="No"/>
+    <bpmn:sequenceFlow id="Flow_11" sourceRef="Node_4" targetRef="Node_6"/>
+    <bpmn:sequenceFlow id="Flow_12" sourceRef="Node_5" targetRef="Node_6"/>
+  </bpmn:process>
+  <bpmndi:BPMNDiagram id="BPMNDiagram_1">
+    <bpmndi:BPMNPlane id="BPMNPlane_1" bpmnElement="Process_1">
+      <bpmndi:BPMNShape id="Shape_Node_1" bpmnElement="Node_1">
+        <dc:Bounds x="67.19999999999999" y="307.20000000000005" width="57.599999999999994" height="57.599999999999994"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_Node_2" bpmnElement="Node_2">
+        <dc:Bounds x="192.0" y="288.0" width="144.0" height="96.0"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_Node_3" bpmnElement="Node_3">
+        <dc:Bounds x="432.0" y="288.0" width="96.0" height="96.0"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_Node_4" bpmnElement="Node_4">
+        <dc:Bounds x="600.0" y="144.0" width="144.0" height="96.0"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_Node_5" bpmnElement="Node_5">
+        <dc:Bounds x="600.0" y="432.0" width="144.0" height="96.0"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_Node_6" bpmnElement="Node_6">
+        <dc:Bounds x="883.1999999999999" y="307.20000000000005" width="57.599999999999994" height="57.599999999999994"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="Shape_Flow_7" bpmnElement="Flow_7">
+        <di:waypoint x="124.79999999999998" y="336.00000000000006"/>
+        <di:waypoint x="192.0" y="336.0"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Shape_Flow_8" bpmnElement="Flow_8">
+        <di:waypoint x="336.0" y="336.0"/>
+        <di:waypoint x="432.0" y="336.0"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Shape_Flow_9" bpmnElement="Flow_9">
+        <di:waypoint x="528.0" y="300.0"/>
+        <di:waypoint x="608.0" y="240.0"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Shape_Flow_10" bpmnElement="Flow_10">
+        <di:waypoint x="528.0" y="372.0"/>
+        <di:waypoint x="608.0" y="432.0"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Shape_Flow_11" bpmnElement="Flow_11">
+        <di:waypoint x="744.0" y="235.20000000000005"/>
+        <di:waypoint x="883.1999999999999" y="318.72"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Shape_Flow_12" bpmnElement="Flow_12">
+        <di:waypoint x="744.0" y="436.8"/>
+        <di:waypoint x="883.1999999999999" y="353.2800000000001"/>
+      </bpmndi:BPMNEdge>
+    </bpmndi:BPMNPlane>
+  </bpmndi:BPMNDiagram>
+</bpmn:definitions>
